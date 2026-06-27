@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lamiya Hospital — Connect With Us</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FDF8F6;
+    --ink:#2A1F28;
+    --ink-soft:#7A6670;
+    --magenta:#B5226E;
+    --purple:#7B1560;
+    --blush:#F6E1EA;
+    --line:rgba(123,21,96,0.16);
+    --card:#FFFFFF;
+  }
+
+  *{box-sizing:border-box;}
+
+  body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Work Sans", sans-serif;
+    padding:48px 20px 36px;
+  }
+
+  .wrap{
+    width:100%;
+    max-width:420px;
+  }
+
+  header{
+    text-align:center;
+  }
+
+  .seal{
+    width:128px;
+    height:128px;
+    margin:0 auto;
+    display:block;
+  }
+
+  .seal-tick{
+    stroke:var(--purple);
+    stroke-width:1.4;
+    opacity:0.55;
+  }
+
+  .seal-ring{
+    fill:none;
+    stroke:var(--magenta);
+    stroke-width:1.2;
+  }
+
+  .seal-mono{
+    font-family:"Fraunces", serif;
+    font-size:30px;
+    font-weight:600;
+    fill:var(--purple);
+  }
+
+  .name{
+    font-family:"Fraunces", serif;
+    font-size:27px;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    margin:18px 0 3px;
+  }
+
+  .loc{
+    font-size:11.5px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--purple);
+    font-weight:600;
+    margin:0;
+  }
+
+  .divider{
+    width:46px;
+    height:2px;
+    margin:20px auto 0;
+    background:linear-gradient(90deg, var(--magenta), var(--purple));
+    border-radius:2px;
+  }
+
+  .cards{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:30px;
+  }
+
+  .card{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:15px 16px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    text-decoration:none;
+    color:var(--ink);
+    transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+    box-shadow:0 1px 2px rgba(123,21,96,0.04);
+    opacity:0;
+    transform:translateY(8px);
+    animation:rise .5s ease forwards;
+  }
+
+  .card:nth-child(1){animation-delay:.05s}
+  .card:nth-child(2){animation-delay:.12s}
+  .card:nth-child(3){animation-delay:.19s}
+  .card:nth-child(4){animation-delay:.26s}
+  .card:nth-child(5){animation-delay:.33s}
+
+  @keyframes rise{
+    to{opacity:1; transform:translateY(0);}
+  }
+
+  .card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 22px rgba(123,21,96,0.12);
+    border-color:rgba(123,21,96,0.32);
+  }
+  .card:active{ transform:scale(0.98); }
+
+  .icon{
+    flex-shrink:0;
+    width:42px;
+    height:42px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--blush);
+    color:var(--magenta);
+  }
+  .icon svg{ width:21px; height:21px; }
+
+  .text{ flex:1; min-width:0; }
+  .text strong{
+    display:block;
+    font-size:14.5px;
+    font-weight:600;
+    line-height:1.25;
+  }
+  .text span{
+    display:block;
+    font-size:12.5px;
+    color:var(--ink-soft);
+    margin-top:2px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+
+  .arrow{
+    flex-shrink:0;
+    color:var(--purple);
+    opacity:0.45;
+  }
+  .arrow svg{ width:16px; height:16px; }
+
+  footer{
+    text-align:center;
+    margin-top:34px;
+    font-size:11.5px;
+    letter-spacing:0.02em;
+    color:var(--ink-soft);
+  }
+  footer .depts{
+    margin-top:5px;
+    font-weight:600;
+    color:var(--purple);
+    letter-spacing:0.03em;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .card{ animation:none; opacity:1; transform:none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <svg class="seal" viewBox="0 0 132 132" id="seal">
+      <circle class="seal-ring" cx="66" cy="66" r="60"></circle>
+      <circle class="seal-ring" cx="66" cy="66" r="50" opacity="0.5"></circle>
+      <g id="ticks"></g>
+      <text x="66" y="76" text-anchor="middle" class="seal-mono">LH</text>
+    </svg>
+    <h1 class="name">Lamiya Hospital</h1>
+    <p class="loc">Kollam · Kerala</p>
+    <div class="divider"></div>
+  </header>
+
+  <div class="cards">
+
+    <a class="card" href="https://wa.me/918921557908?text=Hi%20Lamiya%20Hospital%2C%20I%27d%20like%20to%20know%20more" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 1 1-3.8-7.1"/><path d="M21 11.5c0 4.7-3.8 8.5-8.5 8.5-1.4 0-2.8-.3-4-1L4 20l1.2-4.3a8.4 8.4 0 0 1-1.2-4.4"/><path d="M8.5 9.5c.3 2.4 2.4 4.4 4.7 4.7"/></svg>
+      </span>
+      <span class="text">
+        <strong>Message us on WhatsApp</strong>
+        <span>Usually replies within the day</span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+
+    <a class="card" href="mailto:hrlamiya@gmail.com">
+      <span class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      </span>
+      <span class="text">
+        <strong>Write to us</strong>
+        <span>hrlamiya@gmail.com</span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+
+    <a class="card" href="https://www.instagram.com/lamiya_hospital?igsh=MTcwNXQzanMzZHR2" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="0.6" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span class="text">
+        <strong>See what's new</strong>
+        <span>Photos, tips and updates</span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+
+    <a class="card" href="https://www.linkedin.com/in/lamiya-hospital-322b40402?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2.3"/><circle cx="17" cy="7" r="2.3"/><circle cx="17" cy="17" r="2.3"/><path d="M8.7 15.6L15.3 8.4"/><path d="M17 9.3V14.7"/></svg>
+      </span>
+      <span class="text">
+        <strong>Connect with us</strong>
+        <span>Hospital updates and hiring</span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+
+    <a class="card" href="https://share.google/JERIP0IpYCQLLYaVl" target="_blank" rel="noopener">
+      <span class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.3"/></svg>
+      </span>
+      <span class="text">
+        <strong>Find us on the map</strong>
+        <span>Directions, hours and reviews</span>
+      </span>
+      <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a>
+
+  </div>
+
+  <footer>
+    Multi-specialty care, close to home
+    <div class="depts">Dermatology · Dental · General</div>
+  </footer>
+
+</div>
+
+<script>
+  // Draw the clinical-dial tick marks around the seal
+  (function(){
+    var ticks = document.getElementById('ticks');
+    var count = 28, cx = 66, cy = 66, rOuter = 56, rInner = 51;
+    for (var i = 0; i < count; i++){
+      var angle = (i / count) * 2 * Math.PI;
+      var x1 = cx + rOuter * Math.cos(angle);
+      var y1 = cy + rOuter * Math.sin(angle);
+      var x2 = cx + rInner * Math.cos(angle);
+      var y2 = cy + rInner * Math.sin(angle);
+      var line = document.createElementNS('http://www.w3.org/2000/svg','line');
+      line.setAttribute('x1', x1.toFixed(2));
+      line.setAttribute('y1', y1.toFixed(2));
+      line.setAttribute('x2', x2.toFixed(2));
+      line.setAttribute('y2', y2.toFixed(2));
+      line.setAttribute('class','seal-tick');
+      ticks.appendChild(line);
+    }
+  })();
+</script>
+
+</body>
+</html>
